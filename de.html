@@ -1,0 +1,41 @@
+<!doctype html>
+  <html lang="de">
+  <head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Eine praktische Anleitung zum sicheren Aufnehmen und Lösen der Schlossrätsel in Gothic 1 Remake.">
+  <title>Gothic 1 Remake: Schlösser sicher knacken</title>
+<style>
+:root{--ink:#202627;--muted:#52605f;--paper:#f5f2eb;--card:#fffdf8;--accent:#8b3428;--line:#d9d2c4}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 Georgia,serif}header,main,footer{width:min(860px,calc(100% - 32px));margin:auto}header{padding:45px 0 20px}nav{display:flex;gap:.7rem;flex-wrap:wrap;margin:0 0 26px;font:600 .9rem/1.4 system-ui,sans-serif}nav a{padding:.35rem .65rem;border:1px solid var(--line);border-radius:999px;text-decoration:none}nav a[aria-current=page]{background:var(--accent);border-color:var(--accent);color:white}.eyebrow{color:var(--accent);font:700 .78rem/1.3 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase}h1,h2{line-height:1.22}h1{max-width:700px;margin:.35em 0;font-size:clamp(2.2rem,6vw,4rem)}h2{margin-top:2rem;font-size:1.55rem}p,li{max-width:72ch}.lede{color:var(--muted);font-size:1.18rem}main{padding:24px 28px 44px;background:var(--card);border:1px solid var(--line);border-radius:14px}a{color:#762b21;text-decoration-thickness:1px;text-underline-offset:3px}code{padding:.08em .3em;border-radius:4px;background:#eee9df;font:.92em ui-monospace,monospace}footer{padding:22px 0 42px;color:var(--muted);font:.85rem/1.6 system-ui,sans-serif}@media(max-width:560px){body{font-size:16px}main{padding:18px}header{padding-top:30px}}
+  </style>
+  </head>
+  <body>
+  <header>
+  <nav aria-label="Sprache wählen"><a href="./index.html">English</a><a href="./de.html" aria-current="page">Deutsch</a><a href="./pl.html">Polski</a><a href="./ru.html">Русский</a></nav>
+  <div class="eyebrow">Spielerleitfaden · Gothic 1 Remake</div>
+<h1>Das Schloss erst aufnehmen, dann bewegen</h1>
+  <p class="lede">So notierst du ein Schloss mit mehreren Platten, prüfst die berechnete Zugfolge und vermeidest abgebrochene Dietriche durch falsche Ausgangsdaten.</p>
+  </header>
+  <main>
+  <p>Im Gothic 1 Remake können sich mehrere Platten eines Schlosses gegenseitig bewegen. Eine auswendig gelernte Zugfolge passt deshalb nicht automatisch zu jedem Schloss. Behandle jede Truhe als eigenen Zustand, den du sicher messen und prüfen kannst.</p>
+  <p><strong>Sicherheitsregel:</strong> Lege vor dem Test einen Spielstand an. Würde ein Bolzen über Position 1 oder 7 hinausgeschoben, lade neu und teste die andere Richtung.</p>
+<h2>1. Ausgangszustand notieren</h2>
+<ol><li>Zähle die Platten von vorne nach hinten und behalte diese Reihenfolge in allen Notizen bei.</li><li>Notiere die aktuelle Position jedes Bolzens von 1 bis 7. Ziel ist Position 4.</li><li>Schreibe den Namen der Truhe separat auf. Er hilft beim Wiedererkennen, ersetzt aber nicht die Kontrolle der tatsächlichen Positionen.</li></ol>
+<h2>2. Jede Platte aus demselben Zustand testen</h2>
+<p>Lade vor jedem Test denselben Spielstand neu. Wähle eine Platte, drücke <code>A</code> oder <code>D</code> genau einmal und notiere danach alle Bolzenpositionen. An den Veränderungen erkennst du, welche Platten verbunden sind und ob sie sich gleich- oder gegenläufig bewegen.</p>
+<p>Wiederhole das für jede Platte und lade vor jedem Test neu. Sonst misst du später einen bereits veränderten Zustand. Brich einen Test ab, wenn ein Bolzen den Rand überschreiten würde.</p>
+  <h2>3. Den ersten berechneten Zug prüfen</h2>
+  <p>Gib Plattenzahl, Ausgangspositionen und je einen gemessenen Test im <a href="https://gothiclockpicking.com/de/gothic-remake-schloesser-knacken/">kostenlosen Gothic-Remake-Schloss-Solver</a> ein. Vergleiche den ersten vorhergesagten Zug mit dem Spiel. Bewegt sich ein Bolzen anders, halte an und kontrolliere Nummerierung, Ausgangsreihe und Testnotizen.</p>
+<p>Stimmt der erste Zug, führe die angezeigte Folge ruhig aus. Speichere vor einer langen Folge erneut. Im Spiel bewegt <code>A</code> die gewählte Platte nach links, <code>D</code> nach rechts; <code>W</code> und <code>S</code> wählen eine andere Platte.</p>
+<h2>4. Bedingtes Beispiel mit sechs Platten</h2>
+<p>Ausgangspositionen: <code>3, 5, 4, 4, 4, 4</code>. Angenommen, ein frischer Test zeigt, dass <code>A</code> auf Platte 1 Bolzen 1 von 3 auf 4 und den verbundenen Bolzen 2 von 5 auf 4 bewegt. Die übrigen vier Bolzen stehen bereits auf 4. In genau diesem gemessenen Zustand öffnet ein Zug das Schloss. Das ist kein allgemeiner Festcode.</p>
+  <h2>Häufige Ursachen für Abweichungen</h2>
+  <ul><li>Die Platten wurden in den Notizen von der falschen Seite gezählt.</li><li>Zwischen den Tests wurde nicht derselbe Spielstand geladen.</li><li>Der Truhenname stimmt, aber Training oder frühere Züge haben die Positionen verändert.</li><li>Eine Verbindung oder Bewegungsrichtung wurde nur vermutet und nicht einzeln getestet.</li></ul>
+<p>Wenn etwas nicht passt, lade den Ausgangsspielstand und miss erneut, statt die Zugfolge zu erzwingen.</p>
+  <h2>Hinweis zu Autor und Datenschutz</h2>
+<p>Verfasst von Xiao Ke, dem Entwickler des verlinkten Browser-Tools. Der Solver berechnet Züge im Browser; er liest keine Spielstände aus und steuert das Spiel nicht. Ein Freigabelink enthält die Schlossdaten und kann von allen Personen mit diesem Link gelesen werden.</p>
+  <p>Unabhängiges Fanprojekt, nicht mit Alkimia Interactive oder THQ Nordic verbunden und nicht von ihnen unterstützt.</p>
+</main>
+<footer>Praktische Hinweise für Spieler; keine Mods oder festen Truhencodes erforderlich.</footer>
+  </body>
+  </html>
+  

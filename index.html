@@ -12,7 +12,67 @@
                         body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.7 Georgia,serif; }
                             header, main, footer { width:min(860px,calc(100% - 32px)); margin:auto; }
                                 header { padding:52px 0 22px; }
-                                    .eyebrow { color:var(--accent); font:700 .78rem/1.3 system-ui,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
+<!doctype html>
+              <html lang="en">
+              <head>
+              <meta charset="utf-8">
+              <meta name="viewport" content="width=device-width, initial-scale=1">
+              <meta name="description" content="A practical method for safely mapping and solving Gothic 1 Remake lockpicking puzzles.">
+              <title>Gothic 1 Remake Lockpicking: A Practical Field Guide</title>
+              <style>
+              :root{--ink:#202627;--muted:#52605f;--paper:#f5f2eb;--card:#fffdf8;--accent:#8b3428;--line:#d9d2c4}
+              *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 Georgia,serif}
+              header,main,footer{width:min(860px,calc(100% - 32px));margin:auto}header{padding:45px 0 20px}
+              nav{display:flex;gap:.7rem;flex-wrap:wrap;margin:0 0 26px;font:600 .9rem/1.4 system-ui,sans-serif}
+              nav a{padding:.35rem .65rem;border:1px solid var(--line);border-radius:999px;text-decoration:none}
+              nav a[aria-current=page]{background:var(--accent);border-color:var(--accent);color:white}
+              .eyebrow{color:var(--accent);font:700 .78rem/1.3 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+              h1,h2{line-height:1.22}h1{max-width:700px;margin:.35em 0;font-size:clamp(2.2rem,6vw,4rem)}
+              h2{margin-top:2rem;font-size:1.55rem}p,li{max-width:72ch}.lede{color:var(--muted);font-size:1.18rem}
+              main{padding:24px 28px 44px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 36px #4a38220b}
+              .callout{margin:1.5rem 0;padding:1rem 1.2rem;border-left:4px solid var(--accent);background:#f5eee4}
+              a{color:#762b21;text-decoration-thickness:1px;text-underline-offset:3px}a:focus-visible{outline:3px solid #bd784e;outline-offset:3px}
+              code{padding:.08em .3em;border-radius:4px;background:#eee9df;font:.92em ui-monospace,monospace}
+              footer{padding:22px 0 42px;color:var(--muted);font:.85rem/1.6 system-ui,sans-serif}
+              @media(max-width:560px){body{font-size:16px}main{padding:18px}header{padding-top:30px}}
+              </style>
+</head>
+  <body>
+    <header>
+      <nav aria-label="Choose guide language">
+        <a href="./index.html" aria-current="page">English</a>a><a href="./de.html">Deutsch</a>a><a href="./pl.html">Polski</a>a><a href="./ru.html">Русский</a>a>
+      </nav>nav>
+      <div class="eyebrow">Player field notes · Gothic 1 Remake</div>div>
+      <h1>Map the lock before you move it</h1>
+    <p class="lede">A careful way to record a multi-plate lock, avoid a broken pick, and check a solution against the game state before committing to a long sequence.</p>p>
+    </header>
+  <main>
+    <p>Gothic 1 Remake uses a lock puzzle whose plates can affect one another. A memorized sequence is unreliable when the starting pins or connections differ. This guide treats each chest as a small system to measure rather than a fixed code to copy.</p>
+  <div class="callout"><strong>Safety rule:</strong> make a save before testing. If a pin would leave the seven-position track, reload and test the other direction instead of risking the pick.</div>div>
+  <h2>1. Record one clean starting state</h2>
+  <ol><li>Count the plates from the near side to the far side and keep that numbering throughout.</li><li>Write down every pin position from 1 through 7. Position 4 is the goal.</li><li>Note the lock name separately. The name can help identify a known chest, but it does not replace checking the current pin positions.</li></ol>
+  <h2>2. Measure each plate from the same state</h2>
+  <p>Reload your save before every test. Select one plate, press <code>A</code> or <code>D</code> once, then record the new position of every pin. The changed pins reveal which plates are connected; their direction shows whether they move together or oppositely.</p>
+  <p>Repeat for each plate, always reloading first. Otherwise later measurements begin from a changed lock and can misdescribe its connections. Stop and reload if a test would push any pin past position 1 or 7.</p>
+  <h2>3. Check the first predicted move</h2>
+  <p>Enter the plate count, starting positions, and one measured test for each plate in the <a href="https://gothiclockpicking.com/">free Gothic Remake lock solver</a>a>. Compare the solver's first predicted move with the game. If any pin lands somewhere else, stop and check the plate numbering, saved starting row, and test notes.</p>
+  <p>After a matching first move, follow the displayed sequence at a steady pace. Save again before a long sequence. In the game, <code>A</code> and <code>D</code> move the selected plate; <code>W</code> and <code>S</code> change the selected plate.</p>
+  <h2>4. A small conditional example</h2>
+  <p>Suppose a six-plate lock starts at <code>3, 5, 4, 4, 4, 4</code>code>. If a fresh test proves that moving plate 1 with <code>A</code>code> moves pin 1 from 3 to 4 and pin 2 from 5 to 4, the other four pins already meet the target. This example only applies to that measured state and connection; it is not a universal chest code.</p>
+  <h2>Common causes of a mismatch</h2>
+  <ul><li>A plate was numbered from the opposite end in the notes.</li><li>A test started from a lock state changed by an earlier test.</li><li>The chest name matched, but training or previous moves changed the starting row.</li><li>A connection direction was inferred without recording a single-step result.</li></ul>
+  <p>When any of these happen, return to the same save and measure again rather than forcing the sequence.</p>
+  <h2>About this guide</h2>
+  <p>Written by Xiao Ke, creator of the linked browser tool. The solver calculates moves in the browser; it does not read game saves or control the game. A shared puzzle link contains lock settings, so only share it if you are comfortable showing those settings.</p>
+  <p>This is an independent fan project and is not affiliated with or endorsed by Alkimia Interactive or THQ Nordic.</p>
+  </main>
+  <footer>Practical notes for players. No fixed lock codes, mods, or save-file access required.</footer>
+  </body>
+</html>html>
+</footer></p></p></li></li></ul></p></code></code></p></p></code></code></p></li></li></ol></h2></strong></p>
+  </main></h1>
+    </header>
+  </body>.eyebrow { color:var(--accent); font:700 .78rem/1.3 system-ui,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
                                         h1,h2,h3 { line-height:1.22; }
                                             h1 { max-width:700px; margin:.35em 0; font-size:clamp(2.2rem,6vw,4rem); }
                                                 h2 { margin-top:2rem; font-size:1.55rem; }
